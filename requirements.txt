@@ -1,0 +1,16 @@
+# Ollama RAG Chatbot - Requirements
+# No API keys needed! Fully offline.
+
+langchain>=0.3.0
+langchain-community>=0.2.0
+langchain-ollama>=0.1.0
+langchain-text-splitters>=0.2.0
+langchain-core>=0.2.0
+
+chromadb>=0.4.24
+streamlit>=1.33.0
+pypdf>=4.2.0
+
+# Web search dependencies (optional - for internet-enhanced RAG)
+requests>=2.31.0
+beautifulsoup4>=4.12.0
